@@ -12,4 +12,5 @@ perubahan pada file `data.txt`.
 - NIM 2401304
 
 
-- Nama Anggota 2 
+- Aldilah Rihadatul'ais
+- NIM 2401628 
